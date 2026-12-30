@@ -107,4 +107,7 @@ xcodebuild -project com.lens/com.lens.xcodeproj -scheme com.lens \
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+
+Lens application code and documentation for which the project holds licensing rights is licensed under the **MIT + No Capture License (MITNC-1.1)**, identified as `LicenseRef-MITNC-1.1`. It provides MIT-style permissions subject to conduct-based exclusions. See [LICENSE](LICENSE) for the full terms and the [official v1.1 text](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE).
+
+Third-party code and assets retain their respective licenses and notices. Earlier Apache-2.0 releases retain their original terms. See [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt).

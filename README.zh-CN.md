@@ -107,4 +107,7 @@ xcodebuild -project com.lens/com.lens.xcodeproj -scheme com.lens \
 
 ## 许可证 / License
 
-Apache-2.0. 详见 `LICENSE` / See `LICENSE`.
+
+本项目的应用代码与文档中有权授权的原创部分采用 **MIT + No Capture License（MITNC-1.1）**，识别符为 `LicenseRef-MITNC-1.1`。该许可证提供 MIT 式授权，并对符合特定行为条件的排除方作出限制。完整权利和义务以 [LICENSE](LICENSE) 原文为准。版本来自 [MITNC-1.1 官方归档](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+
+第三方代码和素材继续遵循其原有许可证与权利声明。此前按 Apache-2.0 发布的版本仍适用当时的许可，原文见 [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)。
